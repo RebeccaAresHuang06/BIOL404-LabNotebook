@@ -370,7 +370,7 @@ of where you currently are. This should be where the `.html` files are stored.
 laptop.
 
    ```bash
-   scp wm-username@bora.sciclone.wm.edu:PASTE-YOUR-PATH
+   scp hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/raw_read_prep/\*.html . # AI-assisted
    ```
 
 ---

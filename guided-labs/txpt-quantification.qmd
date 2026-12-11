@@ -86,7 +86,9 @@ manipulation to prepare everything.
 7. You will use your **local** terminal (not connected to the HPC) to upload data
 to the `transcript_quantification`.
    ```bash
-   scp [DRAG-FILE-TO-TERMINAL] wm-username@bora.sciclone.wm.edu:[PASTE-THE-PWD-PATH]
+   scp ~/Downloads/Guided_DGE_Data/Drosophila.Genome.fasta hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification # AI-assisted
+   scp ~/Downloads/Guided_DGE_Data/Drosophila.Transcriptome.fasta hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification # AI-assisted
+   scp ~/Downloads/Guided_DGE_Data/Drosophila.decoys.txt hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification # AI-assisted
    ```
 
    `scp` works by moving files **from** a location **to** another location.
@@ -289,7 +291,7 @@ transcript-level quantification files from `Salmon`
 
    ::: {.callout-tip title="In case you get stumped" collapse="true"}
    ```bash
-   cd [PATH-TO-DRAG-QUANT-DATA-FOLDER]
+   cd ~/Desktop/DGE_Analysis # AI-assisted
    ```
    :::
 
@@ -305,14 +307,14 @@ to the `Salmon_Quant` folder on the HPC.
    In your **local** terminal, use `scp` to download the data.
 
    ```bash
-   scp -r wm-username@bora.sciclone.wm.edu:[PATH-TO-SALMON-QUANT-DATA-FOLDER]/Dmel* .
+   scp -r hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification/Salmon_Quant/Dmel* . # AI-assisted
    ```
 
    ::: {.callout-tip title="For Mac Users" collapse="true"}
    Sometimes the terminal hates the `wildcard` character, `*`. To force it to use
    it in a way that makes sense, you just need to slightly adjust the `scp` command
    ```bash
-   scp -r wm-username@bora.sciclone.wm.edu:[PATH-TO-SALMON-QUANT-DATA-FOLDER]/Dmel\* .
+   scp -r hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification/Salmon_Quant/Dmel\* . # AI-assisted
    ```
    :::
 

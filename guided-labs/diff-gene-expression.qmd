@@ -79,7 +79,7 @@ You can name this anything you want (I am going to call mine `DGE_Analysis`)
 7. You will use your **local** terminal (not connected to the HPC) to download
 the data from the `Salmon_Quant` folder.
    ```bash
-   scp -r wm-username@bora.sciclone.wm.edu:[PASTE-THE-PWD-PATH]/Salmon_Quant ./
+   scp -r hhuang14@bora.sciclone.wm.edu:/sciclone/scr10/hhuang14/Biol404L/transcript_quantification/Salmon_Quant ./ # AI-assisted
    ```
 
    `scp` works by moving files **from** a location **to** another location.
@@ -172,7 +172,7 @@ To do this, you will need the `PATH` to this file. This is pretty easy to do!
 
 2. We can put this `PATH` into `R-Studio`
    ```r
-   txdb <- makeTxDbFromGFF(file = "PATH-TO-GTF-FILE", format = "gtf")
+   txdb <- makeTxDbFromGFF(file = "~/Desktop/DGE_Analysis/Drosophila.Genome.gtf", format = "gtf") # AI-assisted
    ```
 
 3. Now we need to extract the transcript names
@@ -203,7 +203,7 @@ together.
 
 7. Using the `PATH` you copied, let's save the table.
    ```r
-   write.csv(tx2gene, file = "PATH-TO-GTF-FILE/dmel.tx2gene", row.names = FALSE)
+   write.csv(tx2gene, file = "~/Desktop/DGE_Analysis/dmel.tx2gene", row.names = FALSE) # AI-assisted
    ```
 
 Now we just need to update the meta-data table and we are nearly set!
@@ -252,7 +252,7 @@ when you need to access the terminal.
 your folder. This ***should*** be the same as the path you copied above, just removing
 the file.
    ```r
-   dir <- "PATH-TO-FOLDER"
+   dir <- "~/Desktop/DGE_Analysis" # AI-assisted
    ```
 
 3. Next is to make another variable, `samples`. We will pass it the location of
